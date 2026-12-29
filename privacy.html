@@ -5,49 +5,104 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DoomBlocker Privacy Policy</title>
 <meta name="description" content="Privacy policy for DoomBlocker, the app blocker for iPhone.">
+<meta http-equiv="x-dns-prefetch-control" content="off">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DoomBlocker Privacy Policy">
+<meta property="og:description" content="Privacy policy for DoomBlocker, the app blocker for iPhone.">
+<meta property="og:image" content="https://abhishek-dangol.github.io/doomblocker-site/img/icon.png">
+<meta property="og:image:alt" content="DoomBlocker app icon">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://abhishek-dangol.github.io/doomblocker-site/img/icon.png">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="icon" type="image/png" href="img/icon-dark.png" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preload" href="BricolageGrotesque.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
-  <h1>DoomBlocker</h1>
-  <p>Privacy policy</p>
-  <nav><a href="index.html">Support</a><a href="privacy.html">Privacy policy</a></nav>
+  <a class="brand" href="index.html">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="img/icon-dark.png">
+      <img src="img/icon.png" alt="" width="52" height="52">
+    </picture>
+    DoomBlocker
+  </a>
+  <nav aria-label="Main">
+    <a href="index.html">Support</a>
+    <a href="privacy.html" aria-current="page">Privacy policy</a>
+  </nav>
 </header>
 <main>
-  <section>
-    <h2>The short version</h2>
-    <p>DoomBlocker has no accounts, no ads and no tracking. We don't collect your name, email, contacts or location, and we can't see which apps you block.</p>
+  <div class="policy-title">
+    <h1>Privacy policy</h1>
     <p>Effective date: December 28, 2026.</p>
+  </div>
+  <section id="short-version" class="overview">
+    <div>
+      <h2>The short version</h2>
+      <p>DoomBlocker has no accounts, no ads and no tracking. We don't collect your name, email, contacts or location, and we can't see which apps you block.</p>
+      <p class="more"><a href="#countdown">How the countdown uses our server</a></p>
+    </div>
+    <img src="img/sandy-yoga.png" width="600" height="600" alt="Sandy meditating">
   </section>
-  <section>
-    <h2>What stays on your iPhone</h2>
-    <p>Your limits, streak, favorites, gratitude journal and settings are saved on your iPhone. We never receive them.</p>
-    <p><strong>Screen Time.</strong> Apple's Screen Time does the locking. Apple gives DoomBlocker a code for each app you pick. App names and usage numbers are only used on your iPhone, to draw the lock screen and your stats. We never receive them.</p>
-    <p><strong>Camera.</strong> If you choose squats or push-ups, the camera counts them. Nothing is recorded, and the picture never leaves your iPhone.</p>
-    <p><strong>Steps.</strong> If you choose a walk, your iPhone's step count is read during that walk. It never leaves your iPhone.</p>
-  </section>
-  <section>
-    <h2>The countdown</h2>
-    <p>While a locked app is open, a countdown can show in the Dynamic Island and on the Lock Screen. To close it on time, the app sends our server a random code that Apple made for that countdown, plus its start and end time. We don't get your name, your Apple account or which app is open.</p>
-    <p>The server asks Apple to close the countdown at the end time and then deletes the code and the times. If you close the countdown earlier, they are still kept until its end time. If our server has a problem, deleting can take longer. The server runs at a hosting company, Supabase, which also sees the network address (IP address) of the request, like any website you visit, and keeps short-term technical logs. If a countdown can't be closed, a short piece of its code can appear in those logs.</p>
-    <p>Don't want this? Turn off Live Activities for DoomBlocker in the iPhone's Settings. No countdown shows then and nothing is sent.</p>
-  </section>
-  <section>
-    <h2>Payments</h2>
-    <p>The one-time payment goes through Apple. We never see your card or your Apple account.</p>
-  </section>
-  <section>
-    <h2>Deleting your data</h2>
-    <p>Deleting the app deletes what it saved. One thing stays on your iPhone: the day your free 7 days began, so they can't be started twice. We have no account or profile of you to delete.</p>
-  </section>
-  <section>
-    <h2>Children</h2>
-    <p>We don't knowingly collect personal information from anyone, including children. The app has no ads, chat or social features.</p>
-  </section>
-  <section>
-    <h2>Changes and contact</h2>
-    <p>If this policy changes, we will update the date above. Questions: <a href="mailto:abhi.dangol@gmail.com?subject=DoomBlocker%20privacy">abhi.dangol@gmail.com</a>.</p>
-  </section>
+
+  <div class="policy">
+    <details class="contents">
+      <summary>On this page<span aria-hidden="true"></span></summary>
+      <ul>
+        <li><a href="#iphone">What stays on your iPhone</a></li>
+        <li><a href="#countdown">The countdown</a></li>
+        <li><a href="#payments">Payments</a></li>
+        <li><a href="#deleting">Deleting your data</a></li>
+        <li><a href="#children">Children</a></li>
+        <li><a href="#contact">Changes and contact</a></li>
+      </ul>
+    </details>
+    <nav aria-labelledby="contents">
+      <h2 id="contents">On this page</h2>
+      <a href="#short-version">The short version</a>
+      <a href="#iphone">What stays on your iPhone</a>
+      <a href="#countdown">The countdown</a>
+      <a href="#payments">Payments</a>
+      <a href="#deleting">Deleting your data</a>
+      <a href="#children">Children</a>
+      <a href="#contact">Changes and contact</a>
+    </nav>
+
+    <div class="prose">
+      <section id="iphone">
+        <h2>What stays on your iPhone</h2>
+        <p>Your limits, streak, favorites, gratitude journal and settings are saved on your iPhone. We never receive them.</p>
+        <p><strong>Screen Time.</strong> Apple's Screen Time does the locking. Apple gives DoomBlocker a code for each app you pick. App names and usage numbers are only used on your iPhone, to draw the lock screen and your stats. We never receive them.</p>
+        <p><strong>Camera.</strong> If you choose squats or push-ups, the camera counts them. Nothing is recorded, and the picture never leaves your iPhone.</p>
+        <p><strong>Steps.</strong> If you choose a walk, your iPhone's step count is read during that walk. It never leaves your iPhone.</p>
+      </section>
+      <section id="countdown">
+        <h2>The countdown</h2>
+        <p>While a locked app is open, a countdown can show in the Dynamic Island and on the Lock Screen. To close it on time, the app sends our server a random code that Apple made for that countdown, plus its start and end time. We don't get your name, your Apple account or which app is open.</p>
+        <p>The server asks Apple to close the countdown at the end time and then deletes the code and the times. If you close the countdown earlier, they are still kept until its end time. If our server has a problem, deleting can take longer. The server runs at a hosting company, Supabase, which also sees the network address (IP address) of the request, like any website you visit, and keeps short-term technical logs. If a countdown can't be closed, a short piece of its code can appear in those logs.</p>
+        <p>Don't want this? Turn off Live Activities for DoomBlocker in the iPhone's Settings. No countdown shows then and nothing is sent.</p>
+      </section>
+      <section id="payments">
+        <h2>Payments</h2>
+        <p>The one-time payment goes through Apple. We never see your card or your Apple account.</p>
+      </section>
+      <section id="deleting">
+        <h2>Deleting your data</h2>
+        <p>Deleting the app deletes what it saved. One thing stays on your iPhone: the day your free 7 days began, so they can't be started twice. We have no account or profile of you to delete.</p>
+      </section>
+      <section id="children">
+        <h2>Children</h2>
+        <p>We don't knowingly collect personal information from anyone, including children. The app has no ads, chat or social features.</p>
+      </section>
+      <section id="contact">
+        <h2>Changes and contact</h2>
+        <p>If this policy changes, we will update the date above. Questions: <a href="mailto:abhi.dangol@gmail.com?subject=DoomBlocker%20privacy">abhi.dangol@gmail.com</a>.</p>
+      </section>
+    </div>
+  </div>
 </main>
 <footer>DoomBlocker &middot; Kathston Labs</footer>
 </body>
